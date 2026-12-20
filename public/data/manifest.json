@@ -1,7 +1,7 @@
 {
   "appName": "GeoAIStat",
-  "generatedAt": "2026-12-12T21:41:54.319Z",
-  "lastRefresh": "2026-12-12T21:41:54.319Z",
+  "generatedAt": "2026-12-20T11:44:01.830Z",
+  "lastRefresh": "2026-12-20T11:44:01.830Z",
   "defaultStoryId": "coastal-acceleration",
   "providers": [
     {
@@ -47,7 +47,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "USA",
-      "checksum": "0f910185b447",
+      "checksum": "c32f822ecd0a",
       "availableGeographies": [
         "USA",
         "SGP",
@@ -92,7 +92,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "SGP",
-      "checksum": "4a18453aeb31",
+      "checksum": "2b48bfa73bf9",
       "availableGeographies": [
         "SGP",
         "USA",
@@ -138,7 +138,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "CA",
-      "checksum": "e81b117c59c6",
+      "checksum": "b6c6b6240405",
       "availableGeographies": [
         "CA",
         "NY",
@@ -181,7 +181,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "CA",
-      "checksum": "7a1cf9572b83",
+      "checksum": "ceeab4d9dae8",
       "availableGeographies": [
         "CA",
         "WA",
@@ -224,7 +224,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "SGP",
-      "checksum": "522f270b1ae1",
+      "checksum": "b706b57ed339",
       "availableGeographies": [
         "SGP",
         "USA",
@@ -269,7 +269,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "SGP",
-      "checksum": "32ac7c050f47",
+      "checksum": "8fee13f5b251",
       "availableGeographies": [
         "SGP",
         "AUS",
@@ -314,7 +314,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "CA",
-      "checksum": "1c081f210ad0",
+      "checksum": "beeaaa2967e4",
       "availableGeographies": [
         "CA",
         "WA",
@@ -357,7 +357,7 @@
       ],
       "defaultPeriodId": "2026-02",
       "defaultSelection": "TX",
-      "checksum": "483306c30bf2",
+      "checksum": "9c72cbab0b36",
       "availableGeographies": [
         "TX",
         "CO",
